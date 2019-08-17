@@ -1,0 +1,20 @@
+# Changelog
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [1.0.0-beta] - 2019-08-17
+### Added
+- Aerodrome search facility by title and ICAO code.
+- Scrollable list of multiple aerodrome results.
+- Favourite aerodrome selection, favourite aerodrome will appear at the top of main screen.
+- Most recent weather appears on aerodrome search results and favourite aerodrome section.
+- "Refresh weather" button for favourite aerodrome.
+- "Add weather" button on search results and favourite will allow submission of ATIS like information.
+- "About Aero Met" page.
+
+[Unreleased]: https://github.com/VulcanAnalytics/Aero-Met/wiki/Changelog
+[1.0.0-beta]: https://github.com/VulcanAnalytics/Aero-Met/wiki/Changelog
