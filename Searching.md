@@ -2,6 +2,13 @@
 
 The ability to find aerodromes is at the core of this application. There are currently two locations where you can search for aerodromes, and the latest weather held for them.
 
+## T.L.D.R.
+
+- You can use the search boxes on the **Main** and **Aerodrome Search** pages along with the **Aerodrome Search** and **Search** buttons.
+- Enter partial or full text to get limited or multiple results.
+- Search values are not case sensitive.
+- The **Title** and **ICAO Code** values will be searched.
+
 ## 1. From the Main page
 
 At the bottom of the page you'll find a text entry box with the placeholder text "search term" and an "Aerodrome Search" button beside it.
