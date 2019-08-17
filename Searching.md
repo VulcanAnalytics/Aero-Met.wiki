@@ -1,4 +1,29 @@
 # Searching
 
-The ability to find aerodromes is at the core of this application. There are currently two locations where you can search for aerodromes and the latest weather held for them
+The ability to find aerodromes is at the core of this application. There are currently two locations where you can search for aerodromes, and the latest weather held for them.
 
+## 1. From the Main page
+
+At the bottom of the page you'll find a text entry box with the placeholder text "search term" and an "Aerodrome Search" button beside it.
+
+![Aero Met Main page with Search Term entry and Aerodrome Search button](Aero Met Main Page no Favourite.png)
+
+You may enter part or all of the aerodrome's name or ICAO code into this box via your device's keyboard.
+
+The search is not case sensitive.
+
+![Entering the case insensitive search term](Aerodrome Search text entry.png)
+
+When you click on the "Aerodrome Search" button, after a short delay you will be presented with all of the search results and the last piece of weather information recorded.
+
+![Searching for E g l matched London Heathrow's I C A O Code E G L L and R N A S Eglington](Aerodrome Search Results for Egl.png)
+
+## 2. From the Aerodrome Search page
+
+This page is scrollable when more than a few results are returned.
+
+However you can alter the search term from your previous search and select the "Search" button to update your results.
+
+![Altering previous search on Aerodrome Search page then select Search](Aerodrome Search refine to Heath.png)
+
+This can be useful when your first search returned much more than you expected.
