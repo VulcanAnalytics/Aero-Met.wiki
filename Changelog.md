@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Aerodrome search facility by title and ICAO code.
 - Scrollable list of multiple aerodrome results.
 - Last search term remembered across app restarts.
+- Create an aerodrome if it doesn't already exist.
 - Favourite aerodrome selection, favourite aerodrome will appear at the top of main screen.
 - Favourite aerodrome remembered across app restarts.
 - Most recent weather appears on aerodrome search results and favourite aerodrome section.
