@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - "Refresh weather" button for favourite aerodrome.
 - "Add weather" button on search results and favourite will allow submission of ATIS like information.
 - "About Aero Met" page.
+- Feedback section for user comments and sentiment.
 
 [Unreleased]: https://github.com/VulcanAnalytics/Aero-Met/wiki/Changelog
 [1.0.0-beta]: https://github.com/VulcanAnalytics/Aero-Met/wiki/Changelog
