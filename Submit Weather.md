@@ -12,6 +12,8 @@ This is arguably the most important feature of the **Aero Met** platform. This g
 
 ## 1. Add
 
+To get to the weather submission form click where you see the "Plus" sign throughout the application. This is currently found on the main page and search results page.
+
 ![Add weather](https://github.com/VulcanAnalytics/Aero-Met/wiki/Weather%20Required.png)
 
 ## 2. Fields
