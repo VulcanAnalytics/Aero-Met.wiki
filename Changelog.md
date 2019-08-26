@@ -6,7 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.0.0-beta] - 2019-08-17
+## [1.0.0-beta] - 2019-08-24
 ### Added
 - Aerodrome search facility by title and ICAO code.
 - Scrollable list of multiple aerodrome results.
@@ -19,6 +19,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - "Add weather" button on search results and favourite will allow submission of ATIS like information.
 - "About Aero Met" page.
 - Feedback section for user comments and sentiment.
+- Disclaimer regarding usage.
+- Reset user settings on about page.
 
-[Unreleased]: https://github.com/VulcanAnalytics/Aero-Met/wiki/Changelog
-[1.0.0-beta]: https://github.com/VulcanAnalytics/Aero-Met/wiki/Changelog
+[Unreleased]: https://github.com/VulcanAnalytics/Aero-Met/wiki/images/Changelog
+[1.0.0-beta]: https://github.com/VulcanAnalytics/Aero-Met/wiki/images/Changelog

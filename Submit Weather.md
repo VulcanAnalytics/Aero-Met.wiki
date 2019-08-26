@@ -14,7 +14,7 @@ This is arguably the most important feature of the **Aero Met** platform. This g
 
 To get to the weather submission form click where you see the "Plus" sign throughout the application. This is currently found on the main page and search results page.
 
-![Add weather](https://github.com/VulcanAnalytics/Aero-Met/wiki/Weather%20Required.png)
+![Add weather](https://github.com/VulcanAnalytics/Aero-Met/wiki/images/Weather%20Required.png)
 
 ## 2. Fields
 
@@ -22,7 +22,7 @@ The fields provided on this page are those typically found on an ATIS report [(s
 
 All fields except the observation date/time are optional. The date/time should be submitted as Zulu only.
 
-![Entering ATIS weather details](https://github.com/VulcanAnalytics/Aero-Met/wiki/Weather%20Form%20Complete.png)
+![Entering ATIS weather details](https://github.com/VulcanAnalytics/Aero-Met/wiki/images/Weather%20Form%20Complete.png)
 
 ## 3. Limitations
 
@@ -38,10 +38,10 @@ Please head over to the project page [Release 1.0.0](https://github.com/VulcanAn
 
 ## 4. Acknowledgement
 
-![Weather submitted successfully message](https://github.com/VulcanAnalytics/Aero-Met/wiki/Weather%20Submitted%20Successfully.png)
+![Weather submitted successfully message](https://github.com/VulcanAnalytics/Aero-Met/wiki/images/Weather%20Submitted%20Successfully.png)
 
 ## 5. Weather Message
 
 When you return to the home or search screen you should see the latest information.
 
-![Weather combined into a single observation](https://github.com/VulcanAnalytics/Aero-Met/wiki/Weather%20Available.png)
+![Weather combined into a single observation](https://github.com/VulcanAnalytics/Aero-Met/wiki/images/Weather%20Available.png)
