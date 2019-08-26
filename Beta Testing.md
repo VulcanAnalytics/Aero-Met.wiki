@@ -29,7 +29,7 @@ Microsoft's guidelines on testing Android apps can be found [here](https://docs.
 
 ## Join us on GitHub
 
-If you spot something which needs to be fixed or have an urgent new feature to make the app usable - please head over to the project page [Release 1.0.0](https://github.com/VulcanAnalytics/Aero-Met/projects/1) and raise a new issue for triage.
+If you spot something which needs to be fixed or have an urgent new feature to make the app usable - please head over to the project page [Release 1.0.0](https://github.com/VulcanAnalytics/Aero-Met/projects/1) to see if it is being worked on, and if not raise a new issue for triage [here](https://github.com/VulcanAnalytics/Aero-Met/issues).
 
 Anyone can join GitHub and raise an issue, but if you're also a member of the Beta Testing team then you'll get to comment on the very latest features.
 
