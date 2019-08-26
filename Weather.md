@@ -14,7 +14,7 @@ Aero Met provides a weather sharing platform unlike any other. Any user can crea
 
 One of our goals is to bring together all types of weather information into a single location so that you can build the best picture of what's happening that is possible.
 
-For more information on submitting weather via the app go to the [Submit Weather](./Submit%20Weather.md) page.
+For more information on submitting weather via the app go to the [Submit Weather](https://github.com/VulcanAnalytics/Aero-Met/wiki/Submit-Weather) page.
 
 ## METARS
 
