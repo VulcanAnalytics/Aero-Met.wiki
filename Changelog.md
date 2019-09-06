@@ -5,10 +5,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Added
+- Last weather for favourite aerodrome available when offline. ([Issue 8](https://github.com/VulcanAnalytics/Aero-Met/issues/8))
 
 ## [1.1.0-beta] - 2019-09-05
 ### Added
-- History available for aerodromes returning weather. ([Issue 1](https://github.com/VulcanAnalytics/Aero-Met/issues/10))
+- History available for aerodromes returning weather. ([Issue 1](https://github.com/VulcanAnalytics/Aero-Met/issues/1))
 ### Fixed
 - Month for weather submission incorrect. ([Issue 10](https://github.com/VulcanAnalytics/Aero-Met/issues/10))
 
