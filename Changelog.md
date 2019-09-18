@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Last weather for favourite aerodrome available when offline. ([Issue 8](https://github.com/VulcanAnalytics/Aero-Met/issues/8))
 - Add identifier to trustable messages, padlock locked icon. ([Issue 11](https://github.com/VulcanAnalytics/Aero-Met/issues/11))
+- Can cancel aerodrome search. ([Issue 12](https://github.com/VulcanAnalytics/Aero-Met/issues/12))
 
 ## [1.1.0-beta] - 2019-09-05
 ### Added
